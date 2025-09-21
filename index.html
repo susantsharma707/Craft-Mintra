@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Craft Mitra - AI-Powered Marketplace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="nav-brand">
+                    <span class="brand-icon">✨</span>
+                    <span class="brand-text">Craft Mitra</span>
+                </div>
+                
+                <div class="nav-menu">
+                    <a href="#marketplace" class="nav-link">🏪 Marketplace</a>
+                    <a href="#categories" class="nav-link">📂 Categories</a>
+                    <a href="#search" class="nav-link">🔍 Search</a>
+                </div>
+                
+                <div class="nav-actions">
+                    <button class="nav-icon-btn" id="calendarBtn">📅</button>
+                    <button class="btn btn--primary btn--sm" id="signInBtn">Sign In</button>
+                    <button class="cart-btn" id="cartBtn">
+                        🛒 <span class="cart-count">0</span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section with Blue Gradient -->
+    <section class="hero">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="hero-layout">
+                <!-- Left Content -->
+                <div class="hero-content">
+                    <div class="hero-badge">✨ AI-Powered Marketplace</div>
+                    <h1 class="hero-title">Empower Your Craft Heritage</h1>
+                    <p class="hero-subtitle">Connect traditional artisans with global audiences using AI-driven storytelling, smart marketing tools, and cultural preservation technology.</p>
+                    <div class="hero-cta">
+                        <button class="btn btn--golden btn--lg" id="startSellingBtn">🏪 Start Selling</button>
+                        <button class="btn btn--outline-white btn--lg" id="exploreBtn">Explore Marketplace</button>
+                    </div>
+                </div>
+                
+                <!-- Right Side - Featured Artisans -->
+                <div class="featured-artisans-sidebar">
+                    <h3 class="featured-title">Featured Artisans</h3>
+                    <div class="artisan-cards">
+                        <div class="artisan-card-mini">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b47c?w=60&h=60&fit=crop&crop=face" alt="Priya Sharma" class="artisan-avatar">
+                            <div class="artisan-info">
+                                <div class="artisan-name">Priya Sharma</div>
+                                <div class="artisan-craft">Traditional Pottery</div>
+                                <div class="artisan-rating">⭐ 4.9</div>
+                                <div class="artisan-location">Rajasthan, India</div>
+                            </div>
+                        </div>
+                        
+                        <div class="artisan-card-mini">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=60&h=60&fit=crop&crop=face" alt="Miguel Santos" class="artisan-avatar">
+                            <div class="artisan-info">
+                                <div class="artisan-name">Miguel Santos</div>
+                                <div class="artisan-craft">Hand-woven Textiles</div>
+                                <div class="artisan-rating">⭐ 4.8</div>
+                                <div class="artisan-location">Oaxaca, Mexico</div>
+                            </div>
+                        </div>
+                        
+                        <div class="artisan-card-mini">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=60&h=60&fit=crop&crop=face" alt="Kenji Tanaka" class="artisan-avatar">
+                            <div class="artisan-info">
+                                <div class="artisan-name">Kenji Tanaka</div>
+                                <div class="artisan-craft">Bamboo Crafts</div>
+                                <div class="artisan-rating">⭐ 4.9</div>
+                                <div class="artisan-location">Kyoto, Japan</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Statistics at bottom of hero -->
+        <div class="hero-statistics">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">👥</div>
+                        <div class="stat-number">2,500+</div>
+                        <div class="stat-label">Active Artisans</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">📦</div>
+                        <div class="stat-number">15,000+</div>
+                        <div class="stat-label">Unique Products</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">🌍</div>
+                        <div class="stat-number">45+</div>
+                        <div class="stat-label">Countries Reached</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">⭐</div>
+                        <div class="stat-number">1,200+</div>
+                        <div class="stat-label">Success Stories</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marketplace Section -->
+    <section class="marketplace" id="marketplace">
+        <div class="container">
+            <div class="marketplace-header">
+                <h2 class="section-title">Browse Marketplace</h2>
+                <div class="search-filter-bar">
+                    <div class="search-box">
+                        <input type="text" id="searchInput" placeholder="Search crafts, artisans, or categories..." class="form-control">
+                        <button class="search-btn">🔍</button>
+                    </div>
+                    <select id="categoryFilter" class="form-control category-select">
+                        <option value="">All Categories</option>
+                        <option value="pottery">🏺 Pottery & Ceramics</option>
+                        <option value="textiles">🧵 Textiles & Weaving</option>
+                        <option value="bamboo">🎋 Wood & Bamboo</option>
+                        <option value="metalwork">⚒️ Metalwork</option>
+                        <option value="jewelry">💎 Jewelry</option>
+                        <option value="leather">👜 Leather Goods</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories" id="categories">
+        <div class="container">
+            <h2 class="section-title">Shop by Category</h2>
+            <div class="categories-grid">
+                <div class="category-card" data-category="pottery">
+                    <div class="category-icon">🏺</div>
+                    <div class="category-name">Pottery & Ceramics</div>
+                    <div class="category-count">1,250 items</div>
+                </div>
+                <div class="category-card" data-category="textiles">
+                    <div class="category-icon">🧵</div>
+                    <div class="category-name">Textiles & Weaving</div>
+                    <div class="category-count">980 items</div>
+                </div>
+                <div class="category-card" data-category="bamboo">
+                    <div class="category-icon">🎋</div>
+                    <div class="category-name">Wood & Bamboo</div>
+                    <div class="category-count">750 items</div>
+                </div>
+                <div class="category-card" data-category="metalwork">
+                    <div class="category-icon">⚒️</div>
+                    <div class="category-name">Metalwork</div>
+                    <div class="category-count">650 items</div>
+                </div>
+                <div class="category-card" data-category="jewelry">
+                    <div class="category-icon">💎</div>
+                    <div class="category-name">Jewelry</div>
+                    <div class="category-count">1,100 items</div>
+                </div>
+                <div class="category-card" data-category="leather">
+                    <div class="category-icon">👜</div>
+                    <div class="category-name">Leather Goods</div>
+                    <div class="category-count">420 items</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Features Section -->
+    <section class="ai-features">
+        <div class="container">
+            <h2 class="section-title">AI-Powered Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🤖</div>
+                    <h3 class="feature-title">AI-Powered Storytelling</h3>
+                    <p class="feature-description">Generate compelling narratives about your craft's cultural significance</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌐</div>
+                    <h3 class="feature-title">Global Marketplace</h3>
+                    <p class="feature-description">Reach customers worldwide with our international platform</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3 class="feature-title">Smart Analytics</h3>
+                    <p class="feature-description">Track performance and optimize your craft business</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shopping Cart Modal -->
+    <div class="modal hidden" id="cartModal">
+        <div class="modal-overlay" id="cartOverlay"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Shopping Cart</h3>
+                <button class="modal-close" id="closeCartModal">×</button>
+            </div>
+            <div class="modal-body">
+                <div id="cartItems"></div>
+                <div class="cart-total">
+                    <div class="total-line">
+                        <span>Total: $<span id="cartTotal">0.00</span></span>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn--secondary" id="clearCartBtn">Clear Cart</button>
+                <button class="btn btn--primary" id="checkoutBtn">Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sign In Modal -->
+    <div class="modal hidden" id="signInModal">
+        <div class="modal-overlay" id="signInOverlay"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Sign In to Craft Mitra</h3>
+                <button class="modal-close" id="closeSignInModal">×</button>
+            </div>
+            <div class="modal-body">
+                <form id="signInForm">
+                    <div class="form-group">
+                        <label class="form-label" for="email">Email</label>
+                        <input type="email" id="email" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="password">Password</label>
+                        <input type="password" id="password" class="form-control" required>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--full-width">Sign In</button>
+                </form>
+                <p class="auth-switch">Don't have an account? <a href="#" id="switchToSignUp">Sign up here</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Modal -->
+    <div class="modal hidden" id="productModal">
+        <div class="modal-overlay" id="productOverlay"></div>
+        <div class="modal-content modal-content--large">
+            <div class="modal-header">
+                <h3 id="productModalTitle">Product Details</h3>
+                <button class="modal-close" id="closeProductModal">×</button>
+            </div>
+            <div class="modal-body">
+                <div id="productModalContent"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- User Dashboard (Hidden by default) -->
+    <div class="user-dashboard hidden" id="userDashboard">
+        <div class="container">
+            <div class="dashboard-header">
+                <h2>Welcome back, <span id="userName">User</span>!</h2>
+                <button class="btn btn--secondary" id="logoutBtn">Logout</button>
+            </div>
+            <div class="dashboard-tabs">
+                <button class="dashboard-tab active" data-tab="orders">My Orders</button>
+                <button class="dashboard-tab" data-tab="profile">Profile</button>
+                <button class="dashboard-tab" data-tab="artisan">Sell Crafts</button>
+            </div>
+            <div class="dashboard-content">
+                <div id="ordersTab" class="dashboard-panel active">
+                    <div id="userOrders">No orders yet. Start shopping!</div>
+                </div>
+                <div id="profileTab" class="dashboard-panel">
+                    <div class="profile-form">
+                        <div class="form-group">
+                            <label class="form-label">Full Name</label>
+                            <input type="text" class="form-control" id="fullName">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Location</label>
+                            <input type="text" class="form-control" id="location">
+                        </div>
+                        <button class="btn btn--primary">Update Profile</button>
+                    </div>
+                </div>
+                <div id="artisanTab" class="dashboard-panel">
+                    <div class="artisan-form">
+                        <h3>Start Your Artisan Journey</h3>
+                        <div class="form-group">
+                            <label class="form-label">Craft Specialty</label>
+                            <select class="form-control">
+                                <option>Select your craft</option>
+                                <option>Pottery & Ceramics</option>
+                                <option>Textiles & Weaving</option>
+                                <option>Wood & Bamboo</option>
+                                <option>Metalwork</option>
+                                <option>Jewelry</option>
+                                <option>Leather Goods</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Years of Experience</label>
+                            <input type="number" class="form-control" min="0" max="50">
+                        </div>
+                        <button class="btn btn--primary">Apply to Sell</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
